@@ -27,7 +27,7 @@ NOTE: in the terminal, you will need to run python3 in order to use python 3.+ i
 
 ## Download PyVentory
 ### Windows
-1. goto release page download self-extracting package.  
+1. goto [release page](https://github.com/wifilizerd/Pyventory/releases) download self-extracting package.  
 
 ### (macOS only)
 1. download the pyventory-master zip file from github, there is also the GUI branch you can download until the is merged into the master. 
