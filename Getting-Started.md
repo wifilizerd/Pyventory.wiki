@@ -1,4 +1,4 @@
-# Getting Started
+# Setup
 Here is the setup guide, on this page is the steps needed to start using PyVentory.
 
 ## [Installing Python](#Installing-Python)
