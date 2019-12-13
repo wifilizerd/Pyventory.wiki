@@ -5,7 +5,8 @@ Welcome to the Pyventory wiki!
 * [How to Use](https://github.com/wifilizerd/Pyventory/wiki/Using-Pyventory)  
 
 #Geting CSV files  
-This process with very based on your Inventory Service. Only database systems I have access to using will be listed.
+This process with very based on your Inventory Service. Only database systems I have access to using will be listed.  
+
 *FileMaker
 
 
