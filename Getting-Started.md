@@ -12,7 +12,7 @@ Here is the setup guide, on this page is the steps needed to start using PyVento
 installing python is as simple and download the installer for your OS and running the installer.
   
 ###  Windows
-1. Unless you want to work with the development files. you will only need to download the latest release from (the release page).
+1. Unless you want to work with the development files. you will only need to download the latest release from the [release page](https://github.com/wifilizerd/Pyventory/releases).
 2. if you want to run the latest dev files then you will need to download and install python 3.8+ setting python to change environmental variables.
 3. or open PowerShell and type in python.  
 `python`  
@@ -33,6 +33,8 @@ NOTE: in the terminal, you will need to run python3 in order to use python 3.+ i
 1. download the pyventory-master zip file from github, there is also the GUI branch you can download until the is merged into the master. 
 2. Move the file to an easy to access location (i.e. Documents or Desktop) 
 3. extract files at the location.
+
+macOS release file coming soon.❤❤❤
 
 ## PyVentory on macOS
 * Basic
