@@ -1,4 +1,7 @@
-# How to Use Pyventory
+# How to Use Pyventory  
+
+the First time you run Pyventory you will need to run Database>Update, This will add your exported information into the pyventory database.  
+
 ## Scan
 ### Individual (the individual scanner)  
 This window is used as the primary way to Check Assets in the database. using a barcode scanner will work if programmed to read the barcode and execute enter(depending on the barcode scanner model there are ways to program a return after reading the code).  
